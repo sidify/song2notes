@@ -2,7 +2,7 @@
 
 ## What it does
 
-song2notes records 30 seconds from the default microphone and estimates a basic chord progression and vocal key.
+song2notes listens to audio from the default microphone and estimates a basic chord progression and vocal key.
 
 ## Requirements
 
