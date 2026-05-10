@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "song2notes"
+version = "0.1.0"
+description = "Local-only CLI tool that estimates chord progression and vocal key from a 30-second microphone recording."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "sounddevice",
+    "librosa",
+    "scipy",
+    "rich",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.scripts]
+song2notes = "song2notes.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
